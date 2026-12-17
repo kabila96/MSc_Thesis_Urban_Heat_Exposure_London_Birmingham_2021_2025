@@ -147,7 +147,8 @@
         .jump a.dash .ext { margin-left: auto; padding-left: 6px; color: #b8f0c8; font-size: 13px; }
         .jump .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
         .jump .jump-group.more { padding-top: 16px; border-top: 1px dashed rgba(255,255,255,.14); }
-        .jump .jump-row.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+        .jump .jump-row.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+        @media (max-width: 960px) { .jump .jump-row.projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
         .jump a.proj { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px;
             background: linear-gradient(135deg, rgba(186,160,255,.14), rgba(255,255,255,.04)); border-color: rgba(186,160,255,.40); }
         .jump a.proj:hover { background: linear-gradient(135deg, rgba(186,160,255,.26), rgba(255,255,255,.06)); border-color: #baa0ff; }
@@ -201,7 +202,7 @@
 
                 <div class="jump-group more">
                     <p class="jump-label">More projects by Powell A. Ndlovu</p>
-                    <div class="jump-row projects"><a class="proj" href="https://kabila96.github.io/MatSouth_Health_Access_Analysis-/" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Matabeleland South Health Access</b><small>Ward-level school &amp; clinic access analysis</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a><a class="proj" href="https://kabila96.github.io/Zimbabwe_Health_Access_Analysis/" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Zimbabwe Health Access</b><small>National school &amp; clinic access analysis</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a></div>
+                    <div class="jump-row projects"><a class="proj" href="https://kabila96.github.io/MatSouth_Health_Access_Analysis-/" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Matabeleland South Health Access</b><small>Ward-level school &amp; clinic access analysis</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a><a class="proj" href="https://kabila96.github.io/Zimbabwe_Health_Access_Analysis/" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Zimbabwe Health Access</b><small>National school &amp; clinic access analysis</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a><a class="proj quake" href="https://africageoportal.maps.arcgis.com/apps/instant/portfolio/index.html?appid=315128234c994bbab371817f0177d0eb" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Earthquake December 2024</b><small>ArcGIS Instant App</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a></div>
                 </div>
             </nav>
         </div>
