@@ -159,6 +159,15 @@
         .jump a.proj .pt small { font-size: 12px; opacity: .72; }
         .jump a.proj .ext { margin-left: auto; color: #d9ccff; font-size: 14px; }
         @media (max-width: 640px) { .jump .jump-row.projects { grid-template-columns: 1fr; } }
+        .jump a.proj.featured { grid-column: 1 / -1; padding: 14px 16px;
+            background: linear-gradient(135deg, rgba(253,174,97,.22), rgba(215,25,28,.10) 60%, rgba(255,255,255,.04));
+            border-color: rgba(253,174,97,.6); }
+        .jump a.proj.featured:hover { background: linear-gradient(135deg, rgba(253,174,97,.34), rgba(215,25,28,.16) 60%, rgba(255,255,255,.06)); border-color: #fdae61; }
+        .jump a.proj.featured .pi { width: 38px; height: 38px; font-size: 13px; letter-spacing: .04em;
+            background: linear-gradient(135deg, #ffe3c2, #fdae61); color: #4a1d0c; }
+        .jump a.proj.featured .kick { font-size: 10.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #ffd8a8; }
+        .jump a.proj.featured .pt b { font-size: 15px; }
+        .jump a.proj.featured .ext { color: #ffd8a8; }
         .jump a.feedback .pg { color: #6b4a2b; }
         .jump a.feedback .star { color: #d7191c; font-size: 13px; }
         .jump a.feedback:hover { background: linear-gradient(135deg, #fff1de 0%, #ffbd80 100%); border-color: transparent; }
@@ -202,7 +211,7 @@
 
                 <div class="jump-group more">
                     <p class="jump-label">More projects by Powell A. Ndlovu</p>
-                    <div class="jump-row projects"><a class="proj" href="https://kabila96.github.io/MatSouth_Health_Access_Analysis-/" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Matabeleland South Health Access</b><small>Ward-level school &amp; clinic access analysis</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a><a class="proj" href="https://kabila96.github.io/Zimbabwe_Health_Access_Analysis/" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Zimbabwe Health Access</b><small>National school &amp; clinic access analysis</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a><a class="proj quake" href="https://africageoportal.maps.arcgis.com/apps/instant/portfolio/index.html?appid=315128234c994bbab371817f0177d0eb" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Earthquake December 2024</b><small>ArcGIS Instant App</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a></div>
+                    <div class="jump-row projects"><a class="proj featured" href="https://kabila96.github.io/Bulawayo_Harare_Heat_Exposure_Portfolio_v2/" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">ZW</span><span class="pt"><span class="kick">Zimbabwe adaptation of this thesis</span><b>Urban Surface Heat &amp; Residential Exposure in Bulawayo and Harare, 2021&ndash;2025</b><small>The same method applied at ward level in Zimbabwe</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a><a class="proj" href="https://kabila96.github.io/MatSouth_Health_Access_Analysis-/" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Matabeleland South Health Access</b><small>Ward-level school &amp; clinic access analysis</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a><a class="proj" href="https://kabila96.github.io/Zimbabwe_Health_Access_Analysis/" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Zimbabwe Health Access</b><small>National school &amp; clinic access analysis</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a><a class="proj quake" href="https://africageoportal.maps.arcgis.com/apps/instant/portfolio/index.html?appid=315128234c994bbab371817f0177d0eb" target="_blank" rel="noopener"><span class="pi" aria-hidden="true">+</span><span class="pt"><b>Earthquake December 2024</b><small>ArcGIS Instant App</small></span><span class="ext" aria-hidden="true">&#8599;</span><span class="sr">(opens in a new tab)</span></a></div>
                 </div>
             </nav>
         </div>
